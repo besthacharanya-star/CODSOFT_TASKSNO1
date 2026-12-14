@@ -1,0 +1,14 @@
+[
+    {
+        "name": "Learn Python",
+        "completed": true
+    },
+    {
+        "name": "Complete Internship",
+        "completed": false
+    },
+    {
+        "name": "complete codsoft internship",
+        "completed": false
+    }
+]
